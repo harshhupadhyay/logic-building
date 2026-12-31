@@ -8,6 +8,7 @@ Daily logic building questions solved step by step to prepare for coding intervi
 |---|----------|----------|------|
 | 1 | Harshad Number | Digit Math | [harshad-number.js](./harshad-number.js) |
 | 2 | Reverse a Number | Digit Math | [reverse-number.js](./reverse-number.js) |
+| 3 | Abundant Number | Digit Math | [abundant-number.js](./abundant-number.js) |
 
 ## Patterns Learned So Far
 
@@ -15,4 +16,5 @@ Daily logic building questions solved step by step to prepare for coding intervi
 - `Math.floor(num / 10)` -> remove the last digit
 - `let org_num = num` -> save original number before a `while` loop changes it
 - `rev = rev * 10 + digit` -> build a number backwards
+- `if (n % i === 0) sum += i` -> loop `i` from `1` to `n - 1` to add up divisors of `n`
 - `return true / return false` -> return answers from functions instead of only `console.log`
